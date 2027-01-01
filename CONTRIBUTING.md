@@ -5,6 +5,13 @@ propose changes and how maintainers cut releases.
 
 If you’ve found ShieldPrompt useful, you can also [star the repository](https://github.com/modelpath-dev/ShieldPrompt) to help others find it.
 
+## Pick an issue
+
+Start with an [unassigned good first issue](https://github.com/modelpath-dev/ShieldPrompt/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22).
+Before starting, check recent comments and open PRs to make sure nobody has
+already claimed it—even if the assignee field is empty—and leave a short note
+on the issue saying you are taking it.
+
 ## Workflow
 
 All changes land through pull requests into `stage`. `stage` is promoted to
